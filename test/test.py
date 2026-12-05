@@ -29,10 +29,8 @@ async def test_project(dut):
     dut.rst_n.value = 0
     dut.ui_in[0].value = 0 # enable = 0
     await ClockCycles(dut.clk, 5)
-    # Keep testing the module by changing the input values, waiting
-    for
-    # one or more clock cycles, and asserting the expected output
-    values.
+    # Keep testing the module by changing the input values, waiting for
+    # one or more clock cycles, and asserting the expected output values.
     # Set the input values you want to test
     dut.rst_n.value = 1 # assert the reset
     # Wait for one clock cycle to see the output values
